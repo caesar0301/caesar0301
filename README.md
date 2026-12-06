@@ -4,8 +4,6 @@
 - ✨ [Aug 2026] Deep academic research skill [oh-my-research](https://github.com/caesar0301/oh-my-research).
 - 🤖 [Jul 2026] Soothe agent series, core [nano agent](https://github.com/mirasoth/soothe-nano), full TUI [soothe code](https://github.com/mirasoth/soothe), [CLI headless](https://github.com/caesar0301/fj-ai) and more on the way.
 - ✨ [Mar 2026] Spec-driven skill [Platonic Coding](https://www.xiaming.site/2026/02/06/platonic-coding/) published on [ClawHub](https://clawhub.ai/caesar0301/platonic-coding).
-- ✨ [Jan 2026] Start working on rust-native hypergraph-oriented knowledge engine [Grism](https://github.com/mirasoth/Grism).
-- 🤖 [Jul 2025] Launched a personal academic research agent: [Alithia](https://github.com/caesar0301/alithia)
 
 ---
 
@@ -15,9 +13,11 @@ An independent researcher focusing on **cognitive computation**, **reasoning sys
 
 ## 🛠️ Featured Projects & Contributions
 
-- 🧠 [**flowjet**](https://github.com/caesar0301/flowjet): A headless full coding agent to make your life easy.![GitHub Stars](https://img.shields.io/github/stars/caesar0301/flowjet-agent)
+- 🧱 [**flowspace**](https://github.com/mirasoth/flowspace): Agentic workspace to integrate in any intelligent applications.![GitHub Stars](https://img.shields.io/github/stars/mirasoth/flowspace)
 
-- 🧠 [**soothe**](https://github.com/caesar0301/soothe): Harness 24/7 Autonomous AI Agent that Plans, Acts, and Delivers Results.![GitHub Stars](https://img.shields.io/github/stars/caesar0301/soothe)
+- 🧠 [**flowjet**](https://github.com/mirasoth/flowjet): A headless full coding agent to make your life easy.![GitHub Stars](https://img.shields.io/github/stars/caesar0301/flowjet-agent)
+
+- 🧠 [**soothe**](https://github.com/mirasoth/soothe): Harness 24/7 Autonomous AI Agent that Plans, Acts, and Delivers Results.![GitHub Stars](https://img.shields.io/github/stars/caesar0301/soothe)
 
 - 🧠 [**noesium**](https://github.com/mirasoth/noesium): Towards a cognitive agentic AI system with modular design.![GitHub Stars](https://img.shields.io/github/stars/mirasoth/noesium)
 
